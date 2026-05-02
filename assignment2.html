@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .main {
+            width: 100%;
+            height: 700px;
+            background-image: url(https://img.freepik.com/premium-vector/mountains-view-banner-flat-cartoon-design-rock-peaks-mountains-lake-bears-swimming-water-forest-slopes-lakeside-wildlife-panoramic-landscape-vector-illustration-web-background_198565-1043.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+        }
+
+        .nav {
+            width: 400px;
+            height: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            position: absolute;
+            left: 900px;
+            top: 20px;
+
+        }
+
+        a {
+            text-transform: uppercase;
+            color: #000;
+            text-decoration-line: none;
+
+
+        }
+
+        .button1 {
+            background-color: rgba(157, 207, 157, 0);
+            border: white solid 2px;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        .center {
+            height: 400px;
+            width: 400px;
+
+            backdrop-filter: blur(40px);
+            position: relative;
+            top: 200px;
+            left: 450px;
+            padding: 40px;
+            box-sizing: border-box
+        }
+
+        h1 {
+            display: flex;
+            justify-content: center;
+            text-transform: uppercase;
+            font-family: arial;
+        }
+
+        .mail {
+           
+            position: absolute;
+            width: 300px;
+            background-color: rgba(250, 235, 215, 0);
+            border: #00000000;
+            border-bottom: #474747 solid 2px;
+
+           
+
+        }
+ 
+        .mail::placeholder {
+            color: rgb(51, 51, 51);
+
+        }
+        .pic1{
+            height: 20px;
+            width: 20px;
+            position: absolute;
+            left: 320px;
+        }
+
+        .pass {
+
+            width: 300px;
+            background-color: rgba(250, 235, 215, 0);
+            border: #00000000;
+            border-bottom: #414040 solid 2px;
+
+
+        }
+
+        .pass::placeholder {
+            color: rgb(51, 51, 51);
+        }
+        .texta{
+            position: absolute;
+        
+            left: 250px;
+            top: 200px;
+            font-size: 12px;
+        }
+
+        .button2 {
+
+            width: 300px;
+            height: 25px;
+            background-color: rgb(16, 54, 104);
+            
+            color: white;
+        }
+
+        .text1{
+            color: white;
+
+            
+        }
+
+        .text2{
+            color: white;
+            position: absolute;
+            left: 280px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="nav">
+
+            <a href="">home</a>
+            <a href="">about</a>
+            <a href="">services</a>
+            <a href="">contact</a>
+            <button class="button1">login</button>
+
+
+        </div>
+
+        <div class="center">
+
+            <h1>login</h1>
+
+            <input class="mail" type="email" placeholder="Email">
+            <img class="pic1" src="https://icons.veryicon.com/png/o/business/oa-office/mail-227.png" alt="">
+            <br>
+            <br>
+            <br>
+            <input class="pass" type="password" placeholder="Password">
+             <img class="pic1" src="https://icons.veryicon.com/png/o/miscellaneous/interface-2/hide-invisible-hidden.png" alt="">
+            
+            <label class="texta" for="">Forgot password?</label>
+
+            <br>
+            <br>
+            <input type="checkbox">
+
+
+            <label for="">Reminder me</label>
+
+            <br>
+            <br>
+
+            <button class="button2">Login</button>
+            <br>
+            <br>
+            <label class="text1" for="">Don"t have an account?</label>
+            <label class="text2" for="">Register</label>
+        </div>
+    </div>
+</body>
+
+</html>
